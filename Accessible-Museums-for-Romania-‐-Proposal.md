@@ -1,4 +1,4 @@
-## The problem
+## Defining the problem
 ### General context
 Many Romanian websites lack accessibility features. This greatly impacts users with disabilities.
 
