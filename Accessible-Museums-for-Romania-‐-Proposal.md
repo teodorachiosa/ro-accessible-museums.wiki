@@ -26,8 +26,8 @@ Most museum websites use a CMS (Content Management System) solution, such as Wor
 WordPress is widely used and is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
 
 ### Generic solutions
-- Offer mandatory content accessibility training for website editors. Training courses must be created for website editors. The content should be in Romanian and explained in a simple language, with many practical examples.
-- For WordPress websites, encourage editors to understand and use to accessibility plugins in order to remediate issues. The following plugins also have a Romanian translation.
+- Offer mandatory content accessibility training for website editors. Training courses must be created for website editors. The content should be in Romanian and explained in a simple language, with many practical examples. he content should cover both automated tools/plugins and basic manual testing (e.g. keyboard interaction and visible focus states).
+- For WordPress websites, encourage editors to understand and use accessibility plugins in order to remediate issues. The following plugins also have a Romanian translation.
   - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y - WordPress Plugin](https://wordpress.org/plugins/sa11y/)
   - Equalize Digital Accessibility Checker: [Equalize Digital Accessibility Checker - WordPress Plugin](https://wordpress.org/plugins/accessibility-checker/)
 
