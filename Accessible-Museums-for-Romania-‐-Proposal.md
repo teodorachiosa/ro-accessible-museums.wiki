@@ -22,7 +22,17 @@ This proposal will target museums for the moment, but it's a problem that can be
 
 ## Solutions
 ### Brief technical investigation
-Most museum websites use a CMS (Content Management System) solution, such as WordPress. 
-Fortunately, WordPress is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
+Most museum websites use a CMS (Content Management System) solution, such as WordPress or Joomla. 
+WordPress is widely used and is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
+
+#### Situation #1: The museum already has a website
+Realistically speaking, if a museum already requested a website implementation from an agency, then they're going to want to keep that website.
+The solution in this scenario is to fix the existing accessibility issues.
+
+
+- ...
+- ...
+
+#### Situation #2: The museum would like to create a new website
 
 
