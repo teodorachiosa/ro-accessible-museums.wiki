@@ -27,15 +27,16 @@ WordPress is widely used and is a stable, robust technology, with accessibility 
 
 Generic solution ideas:
 - Offer mandatory content accessibility training for website editors. Training courses must be created for website editors. The content should be in Romanian and explained in a simple language, with many practical examples.
+- For WordPress websites, encourage editors to understand and use to accessibility plugins in order to remediate issues. The following plugins also have a Romanian translation.
+  - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y WordPress Plugin](https://wordpress.org/plugins/sa11y/)
+  - 
 
 ### Scenario #1: The museum already has a website
 Realistically speaking, if a museum already requested a website implementation from an agency in the past, then they're going to want to keep that website to make it worth the financial investment. The solutions in this scenario will be focused on identifying and fixing existing accessibility issues.
 
 Solution ideas:
 - Offer accessibility audits in order to identify the issues. For maximum accuracy, these audits must consider both automated testing (using tools such as [axe DevTools](https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd)) and manual testing using [assistive technology](https://www.w3.org/WAI/people-use-web/tools-techniques/#:~:text=the%20Web%20include%3A-,Assistive%20Technologies,-%E2%80%93%20software%20and%20hardware) and [adaptive strategies](https://www.w3.org/WAI/people-use-web/tools-techniques/#:~:text=keyboard%20or%20mouse.-,Adaptive%20Strategies,-%E2%80%93%20techniques%20that%20people).
-- For WordPress websites, encourage editors to understand and use to accessibility plugins. These plugins must have a Romanian translation to be useful to most Romanian editors.
-  - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y WordPress Plugin](https://wordpress.org/plugins/sa11y/)
-  - 
+
 
 ### Situation #2: The museum would like to create a new website
 
