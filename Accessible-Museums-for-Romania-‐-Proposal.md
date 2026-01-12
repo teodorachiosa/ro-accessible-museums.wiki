@@ -44,8 +44,6 @@ Realistically speaking, if a museum already requested a website implementation f
 
 
 #### Scenario #2: The museum would like to create a new website
-...
-
 ##### Scenario #2 solutions
 - Provide a list of accessible templates/themes to choose from, that offer accessibility from the get-go.
 - The [generic solution ideas](#generic-solutions) listed earlier apply as well.
