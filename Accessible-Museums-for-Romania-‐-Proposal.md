@@ -19,7 +19,7 @@ Many Romanian websites, including museum websites, use accessibility overlays.
 Overlays are technologies known to claim to fix all accessibility issues encountered, but evidence shows they fall short and can even introduce new issues. The [Overlay Fact Sheet](https://overlayfactsheet.com/en/) explains why overlays cannot fix all accessibility issues and cannot guarantee accessibility compliance.
 
 ### Area of application
-This proposal will target museums for the moment, but it's a problem that can be found in digital content from various domains.
+This proposal will target museums for the moment, but it's a problem that can be found and expanded to digital content from various other domains such as government services, banking, e-commerce or travelling.
 
 ---
 
