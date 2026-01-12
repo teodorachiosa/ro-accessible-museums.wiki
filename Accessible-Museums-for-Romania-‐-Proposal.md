@@ -3,8 +3,8 @@
 Many Romanian websites lack accessibility features. This greatly impacts users with disabilities.
 
 ### Legal context
-1. Web Accessibility Directive - [EU Directive 2016/2102](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016L2102) which has been transposed as [Ordonanța de urgență nr. 112](https://legislatie.just.ro/Public/DetaliiDocumentAfis/209421).
-2. European Accessibility Act - [EU Directive 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882) which has been transposed as [Legea nr. 232](https://legislatie.just.ro/Public/DetaliiDocument/257778).
+1. Web Accessibility Directive - [Directive (EU) 2016/2102](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016L2102) which has been transposed as [Ordonanța de urgență nr. 112](https://legislatie.just.ro/Public/DetaliiDocumentAfis/209421).
+2. European Accessibility Act - [Directive (EU) 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882) which has been transposed as [Legea nr. 232](https://legislatie.just.ro/Public/DetaliiDocument/257778).
 
 ### Improper solutions
 Many Romanian websites, including those meant for museums, use accessibility overlays.
