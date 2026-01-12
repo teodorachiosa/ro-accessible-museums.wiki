@@ -53,5 +53,3 @@ Realistically speaking, if a museum already requested a website implementation f
   - **Important**: Inform developers and editors that not all [themes tagged as accessibility-ready](https://wordpress.org/themes/tags/accessibility-ready/) are actually accessible! Some apply outdated accessibility standards (such as WCAG 2.0 when the latest one is 2.2) and some follow no standard at all.
   - 
 - The [generic solution ideas](#generic-solutions) listed earlier apply as well.
-
-
