@@ -29,7 +29,7 @@ Most museum websites use a CMS (Content Management System), such as WordPress or
 WordPress is widely used and is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
 
 ### Generic solutions
-- Offer accessibility training for website editors. 
+- Offer content accessibility training for website editors. 
   - Training courses and checklists must be created for website editors. Brief example: [Editorial checklist from Vox Accessibility Guidelines](https://accessibility.voxmedia.com/#editorial).
   - The content should be in Romanian and explained in a simple language, with many practical examples. 
   - The content should cover both automated tools/plugins and basic manual testing (e.g. keyboard interaction and visible focus states).
