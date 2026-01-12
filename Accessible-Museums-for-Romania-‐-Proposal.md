@@ -28,8 +28,8 @@ WordPress is widely used and is a stable, robust technology, with accessibility 
 ### Generic solutions
 - Offer mandatory content accessibility training for website editors. Training courses must be created for website editors. The content should be in Romanian and explained in a simple language, with many practical examples.
 - For WordPress websites, encourage editors to understand and use to accessibility plugins in order to remediate issues. The following plugins also have a Romanian translation.
-  - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y WordPress Plugin](https://wordpress.org/plugins/sa11y/)
-  - 
+  - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y - WordPress Plugin](https://wordpress.org/plugins/sa11y/)
+  - Equalize Digital Accessibility Checker: [Equalize Digital Accessibility Checker - WordPress Plugin](https://wordpress.org/plugins/accessibility-checker/)
 
 ### Solutions for particular scenarios
 #### Scenario #1: The museum already has a website
