@@ -31,7 +31,8 @@ WordPress is widely used and is a stable, robust technology, with accessibility 
   - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y WordPress Plugin](https://wordpress.org/plugins/sa11y/)
   - 
 
-### Scenario #1: The museum already has a website
+### Scenarios
+#### Scenario #1: The museum already has a website
 Realistically speaking, if a museum already requested a website implementation from an agency in the past, then they're going to want to keep that website to make it worth the financial investment. The solutions in this scenario will be focused on identifying and fixing existing accessibility issues.
 
 Solution ideas:
@@ -39,7 +40,7 @@ Solution ideas:
 - The generic solution ideas listed earlier apply as well.
 
 
-### Situation #2: The museum would like to create a new website
+#### Situation #2: The museum would like to create a new website
 
 Solutions ideas:
 - Provide a list of accessible templates/themes to choose from, that offer accessibility from the get-go.
