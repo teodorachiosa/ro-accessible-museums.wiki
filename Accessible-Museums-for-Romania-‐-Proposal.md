@@ -1,6 +1,6 @@
 ## Defining the problem
 ### General context
-Many Romanian websites lack accessibility features. 
+Many Romanian websites lack accessibility features:
 - Some websites contain digital accessibility issues that act as barriers to users with disabilities, making them unable to, for example, navigate the website or purchase tickets.
 - Some websites don't provide information about accessible physical access, audio tours or braille alternatives.
 With little help from national authorities, we want to take matters into our own hands by bringing more awareness to this issue and implementing solutions that benefit users with disabilities.
