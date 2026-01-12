@@ -1,7 +1,7 @@
 ## Defining the problem
 ### General context
 Many Romanian websites lack accessibility features. This greatly impacts users with disabilities.
-With little help from national authorities, we want to take matters into our own hands to bring more awareness to this issue and to implement solutions that benefit users with disabilities, with EU funding.
+With little help from national authorities, we want to take matters into our own hands by bringing more awareness to this issue and implementing solutions that benefit users with disabilities.
 
 ### Legal context
 1. Web Accessibility Directive - [Directive (EU) 2016/2102](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016L2102) which has been transposed as <a lang="ro" href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/209421">Ordonanța de urgență nr. 112 (page is in Romanian)</a>.
