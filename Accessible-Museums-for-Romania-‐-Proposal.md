@@ -51,5 +51,6 @@ Realistically speaking, if a museum already requested a website implementation f
 #### Scenario #2: The museum would like to create a new website
 ##### Scenario #2 solutions
 - Provide a list of accessible templates/themes to choose from, that offer accessibility from the get-go. Most themes tagged as "accessibility-ready" are OK.
-  - **Important**: Inform developers and editors that not all [themes tagged as accessibility-ready](https://wordpress.org/themes/tags/accessibility-ready/) are actually accessible! Some apply outdated accessibility standards (such as WCAG 2.0 when the latest one is 2.2). Accessibility tools and plugins still need to be used to check if there are any issues.
+  - **Important**: Inform developers and editors that not all [themes tagged as accessibility-ready](https://wordpress.org/themes/tags/accessibility-ready/) are actually accessible! Some apply outdated accessibility standards (such as WCAG 2.0 when the latest one is 2.2). Accessibility tools and plugins still need to be used to check if there are any issues. 
+  - Custom WordPress site builders can also be used. Most accessible features are provided by Kandence. A more detailed report, analyzing various WordPress builders and their level of accessibility can be found here: [WordPress Page Builder Accessibility Comparison 2025](https://equalizedigital.com/wordpress-page-builder-accessibility/).
 - The [generic solution ideas](#generic-solutions) listed earlier apply as well.
