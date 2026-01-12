@@ -13,11 +13,12 @@ Additionally, the national authority responsible for monitoring accessibility co
 ### Improper solutions
 Many Romanian websites, including those meant for museums, use accessibility overlays.
 
-Overlays are technologies known to claim to fix all accessibility issues encountered, but evidence shows they fall short and can even introduce new issues. The website [Overlay Fact Sheet](https://overlayfactsheet.com/en/) explains why overlays cannot fix all accessibility issues and cannot guarantee accessibility compliance.
+Overlays are technologies known to claim to fix all accessibility issues encountered, but evidence shows they fall short and can even introduce new issues. The [Overlay Fact Sheet](https://overlayfactsheet.com/en/) explains why overlays cannot fix all accessibility issues and cannot guarantee accessibility compliance.
 
 ### Area of application
 This proposal will target museums for the moment, but it's a problem that can be found in digital content from various domains.
 
 ## Solutions
 ### Brief technical investigation
-Most of these websites use CMS (Content Management System) solutions such as WordPress. Fortunately, WordPress is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
+Most museum websites use a CMS (Content Management System) solution, such as WordPress. 
+Fortunately, WordPress is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
