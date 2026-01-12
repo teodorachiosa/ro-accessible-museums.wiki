@@ -31,8 +31,8 @@ WordPress is widely used and is a stable, robust technology, with accessibility 
 ### Generic solutions
 - Offer content accessibility training for website editors. 
   - Training courses and checklists must be created for website editors. Brief example: [Editorial checklist from Vox Accessibility Guidelines](https://accessibility.voxmedia.com/#editorial).
-  - The content should be in Romanian and explained in a simple language, with many practical examples. 
-  - The content should cover both automated tools/plugins and basic manual testing (e.g. keyboard interaction and visible focus states).
+  - The training content should be in Romanian and explained in a simple language, with many practical examples. 
+  - The training content should cover both automated tools/plugins and basic manual testing (e.g. keyboard interaction and visible focus states).
 - For WordPress websites, encourage editors to understand and use accessibility plugins in order to remediate issues. The following plugins also have a Romanian translation.
   - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y - WordPress Plugin](https://wordpress.org/plugins/sa11y/)
   - Equalize Digital Accessibility Checker: [Equalize Digital Accessibility Checker - WordPress Plugin](https://wordpress.org/plugins/accessibility-checker/)
