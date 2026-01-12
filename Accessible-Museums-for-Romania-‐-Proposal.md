@@ -25,7 +25,7 @@ This proposal will target museums for the moment, but it's a problem that can be
 Most museum websites use a CMS (Content Management System) solution, such as WordPress or Joomla. 
 WordPress is widely used and is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
 
-### Generic solution ideas:
+### Generic solutions
 - Offer mandatory content accessibility training for website editors. Training courses must be created for website editors. The content should be in Romanian and explained in a simple language, with many practical examples.
 - For WordPress websites, encourage editors to understand and use to accessibility plugins in order to remediate issues. The following plugins also have a Romanian translation.
   - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y WordPress Plugin](https://wordpress.org/plugins/sa11y/)
@@ -37,13 +37,13 @@ Realistically speaking, if a museum already requested a website implementation f
 
 Solution ideas:
 - Offer accessibility audits in order to identify the issues. For maximum accuracy, these audits must consider both automated testing (using tools such as [axe DevTools](https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd)) and manual testing using [assistive technology](https://www.w3.org/WAI/people-use-web/tools-techniques/#:~:text=the%20Web%20include%3A-,Assistive%20Technologies,-%E2%80%93%20software%20and%20hardware) and [adaptive strategies](https://www.w3.org/WAI/people-use-web/tools-techniques/#:~:text=keyboard%20or%20mouse.-,Adaptive%20Strategies,-%E2%80%93%20techniques%20that%20people).
-- The [generic solution ideas](#generic-solution-ideas) listed earlier apply as well.
+- The [generic solution ideas](#generic-solutions) listed earlier apply as well.
 
 
 #### Situation #2: The museum would like to create a new website
 
 Solutions ideas:
 - Provide a list of accessible templates/themes to choose from, that offer accessibility from the get-go.
-- The [generic solution ideas](#generic-solution-ideas) listed earlier apply as well.
+- The [generic solution ideas](#generic-solutions) listed earlier apply as well.
 
 
