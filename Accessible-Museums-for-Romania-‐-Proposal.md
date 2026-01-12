@@ -36,7 +36,7 @@ WordPress is widely used and is a stable, robust technology, with accessibility 
 - For WordPress websites, encourage editors to understand and use accessibility plugins in order to remediate issues. The following plugins also have a Romanian translation.
   - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y - WordPress Plugin](https://wordpress.org/plugins/sa11y/)
   - Equalize Digital Accessibility Checker: [Equalize Digital Accessibility Checker - WordPress Plugin](https://wordpress.org/plugins/accessibility-checker/)
-- Add or update current website content, to illustrate 
+- Add or update current website content to illustrate what accessibility features the museum offers on-site (wheelchair access, audio tours, braille, sign language etc.).
 
 ### Solutions for particular scenarios
 #### Scenario #1: The museum already has a website
