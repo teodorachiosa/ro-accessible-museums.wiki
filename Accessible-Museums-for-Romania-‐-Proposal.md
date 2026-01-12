@@ -1,6 +1,8 @@
 ## Defining the problem
 ### General context
-Many Romanian websites lack accessibility features. This greatly impacts users with disabilities.
+Many Romanian websites lack accessibility features. 
+- Some websites contain digital accessibility issues that act as barriers to users with disabilities, making them unable to, for example, navigate the website or purchase tickets.
+- Some websites don't provide information about accessible physical access, audio tours or braille alternatives.
 With little help from national authorities, we want to take matters into our own hands by bringing more awareness to this issue and implementing solutions that benefit users with disabilities.
 
 ### Legal context
@@ -30,6 +32,7 @@ WordPress is widely used and is a stable, robust technology, with accessibility 
 - For WordPress websites, encourage editors to understand and use accessibility plugins in order to remediate issues. The following plugins also have a Romanian translation.
   - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y - WordPress Plugin](https://wordpress.org/plugins/sa11y/)
   - Equalize Digital Accessibility Checker: [Equalize Digital Accessibility Checker - WordPress Plugin](https://wordpress.org/plugins/accessibility-checker/)
+- Add or update current website content, to illustrate 
 
 ### Solutions for particular scenarios
 #### Scenario #1: The museum already has a website
