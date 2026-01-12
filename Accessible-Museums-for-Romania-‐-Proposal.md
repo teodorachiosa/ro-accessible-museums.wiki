@@ -33,9 +33,9 @@ WordPress is widely used and is a stable, robust technology, with accessibility 
 
 ### Solutions for particular scenarios
 #### Scenario #1: The museum already has a website
-Realistically speaking, if a museum already requested a website implementation from an agency in the past, then they're going to want to keep that website to make it worth the financial investment. The solutions in this scenario will be focused on identifying and fixing existing accessibility issues.
+Realistically speaking, if a museum already requested a website implementation from an agency in the past, then they're going to want to keep that website, to make it worth the financial investment. The solutions in this scenario will be focused on identifying and fixing existing accessibility issues.
 
-#### Scenario #1 solutions
+##### Scenario #1 solutions
 - Offer accessibility audits in order to identify the issues. For maximum accuracy, these audits must consider both automated testing (using tools such as [axe DevTools](https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd)) and manual testing using [assistive technology](https://www.w3.org/WAI/people-use-web/tools-techniques/#:~:text=the%20Web%20include%3A-,Assistive%20Technologies,-%E2%80%93%20software%20and%20hardware) and [adaptive strategies](https://www.w3.org/WAI/people-use-web/tools-techniques/#:~:text=keyboard%20or%20mouse.-,Adaptive%20Strategies,-%E2%80%93%20techniques%20that%20people).
 - The [generic solution ideas](#generic-solutions) listed earlier apply as well.
 
@@ -43,7 +43,7 @@ Realistically speaking, if a museum already requested a website implementation f
 #### Scenario #2: The museum would like to create a new website
 ...
 
-#### Scenario #2 solutions
+##### Scenario #2 solutions
 - Provide a list of accessible templates/themes to choose from, that offer accessibility from the get-go.
 - The [generic solution ideas](#generic-solutions) listed earlier apply as well.
 
