@@ -18,7 +18,11 @@ Overlays are technologies known to claim to fix all accessibility issues encount
 ### Area of application
 This proposal will target museums for the moment, but it's a problem that can be found in digital content from various domains.
 
+---
+
 ## Solutions
 ### Brief technical investigation
 Most museum websites use a CMS (Content Management System) solution, such as WordPress. 
 Fortunately, WordPress is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
+
+
