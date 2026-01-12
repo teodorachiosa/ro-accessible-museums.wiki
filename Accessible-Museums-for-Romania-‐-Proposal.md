@@ -25,7 +25,7 @@ This proposal will target museums for now, but the problems and solutions in thi
 
 ## Solutions
 
-Most museum websites use a CMS (Content Management System) solution, such as WordPress or Joomla. 
+Most museum websites use a CMS (Content Management System), such as WordPress or Joomla. 
 WordPress is widely used and is a stable, robust technology, with accessibility features readily available for editors. Even if the built-in accessible features are few, there are many plugins that can be used instead.
 
 ### Generic solutions
