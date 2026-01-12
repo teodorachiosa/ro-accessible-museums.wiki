@@ -37,6 +37,7 @@ WordPress is widely used and is a stable, robust technology, with accessibility 
   - Sa11y: [Sa11y Official Website](https://sa11y.netlify.app/), [Sa11y - WordPress Plugin](https://wordpress.org/plugins/sa11y/)
   - Equalize Digital Accessibility Checker: [Equalize Digital Accessibility Checker - WordPress Plugin](https://wordpress.org/plugins/accessibility-checker/)
 - Add or update current website content to illustrate what accessibility features the museum offers on-site (wheelchair access, audio tours, braille, sign language etc.).
+- Use accessible 3rd parties (e.g. for purchases).
 
 ### Solutions for particular scenarios
 #### Scenario #1: The museum already has a website
