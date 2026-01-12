@@ -11,7 +11,9 @@ With little help from national authorities, we want to take matters into our own
 Additionally, the national authority responsible for monitoring accessibility compliance in Romania, the [Authority for Digitalization in Romania](https://www.adr.gov.ro/accesibilitate-site-uri-web) has done little to improve general accessibility awareness and training in the country.
 
 ### Improper solutions
-Many Romanian websites, including those meant for museums, use accessibility overlays. 
+Many Romanian websites, including those meant for museums, use accessibility overlays.
+
+Overlays are technologies known to claim to fix all accessibility issues encountered, but evidence shows they fall short and can even introduce new issues. The website [Overlay Fact Sheet](https://overlayfactsheet.com/en/) explains why overlays cannot fix all accessibility issues and cannot guarantee accessibility compliance.
 
 ### Area of application
 This proposal will target museums for the moment, but it's a problem that can be found in digital content from various domains.
